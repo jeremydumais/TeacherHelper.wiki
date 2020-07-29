@@ -1,5 +1,3 @@
-# How to build TeacherHelper from source in Linux
-
 ## Install the requirements
 
 The first step will be to ensure that the follow requirements are installed on your system :
