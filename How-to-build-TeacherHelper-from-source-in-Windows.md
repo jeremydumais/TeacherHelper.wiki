@@ -58,7 +58,7 @@ cmake --build . --config Release
 
 You can run every library tests manually like the example below : 
 ```bash
-bin\Models_unittests
+bin\Models_unittests.exe
 ```
 
 ![Unit tests example](https://github.com/jeremydumais/TeacherHelper/raw/medias/UnitTestsExample.png)
@@ -67,5 +67,5 @@ bin\Models_unittests
 
 ```bash
 cmake -DBUILD_TESTING=off -DQt5_DIR="C:\\Qt\\5.15.0\\msvc2019_64\\lib\\cmake\\Qt5" ..
-make
+cmake --build .
 ```
