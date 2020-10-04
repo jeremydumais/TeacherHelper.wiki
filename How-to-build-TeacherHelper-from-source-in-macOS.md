@@ -24,7 +24,6 @@ git clone https://github.com/jeremydumais/TeacherHelper.git
 cd TeacherHelper
 mkdir build
 cd build
-conan install ..
 ```
 
 ## Build the application
@@ -34,12 +33,12 @@ You may have to indicate to CMake the QT package configuration file, so replace 
 ### Debug mode
 ```bash
 cmake -DQt5_DIR="/usr/local/Cellar/qt/5.15.0/lib/cmake/Qt5" ..
-make
+cmake --build .
 ```
 ### Release mode
 ```bash
 cmake -DCMAKE_BUILD_TYPE=Release -DQt5_DIR="/usr/local/Cellar/qt/5.15.0/lib/cmake/Qt5" ..
-make
+cmake --build .
 ```
 
 ## Install the application
