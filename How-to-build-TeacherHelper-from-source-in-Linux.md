@@ -19,7 +19,6 @@ git clone https://github.com/jeremydumais/TeacherHelper.git
 cd TeacherHelper
 mkdir build
 cd build
-conan install ..
 ```
 
 ## Build the application
@@ -27,12 +26,12 @@ conan install ..
 ### Debug mode
 ```bash
 cmake ..
-make
+cmake --build .
 ```
 ### Release mode
 ```bash
 cmake -DCMAKE_BUILD_TYPE=Release ..
-make
+cmake --build .
 ```
 
 ## Install the application
