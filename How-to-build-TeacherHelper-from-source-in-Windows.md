@@ -21,7 +21,6 @@ git clone https://github.com/jeremydumais/TeacherHelper.git
 cd TeacherHelper
 mkdir build
 cd build
-conan install .. -s build_type=Debug -s compiler="Visual Studio" -s compiler.runtime=MDd --build=missing
 ```
 
 ### Release mode
@@ -30,7 +29,6 @@ git clone https://github.com/jeremydumais/TeacherHelper.git
 cd TeacherHelper
 mkdir build
 cd build
-conan install .. -s build_type=Release -s compiler="Visual Studio" -s compiler.runtime=MD --build=missing
 ```
 
 ## Build the application
