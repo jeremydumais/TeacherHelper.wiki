@@ -59,7 +59,12 @@ You can run every library tests manually like the example below :
 bin\Models_unittests.exe
 ```
 
-![Unit tests example](https://github.com/jeremydumais/TeacherHelper/raw/medias/UnitTestsExample.png)
+or you can run all the unit tests with the following script :
+```bash
+ctest --progress
+```
+
+![Unit tests example](https://github.com/jeremydumais/TeacherHelper/raw/medias/RunUnitTests.png)
 
 ## Build the application without the unit tests
 
