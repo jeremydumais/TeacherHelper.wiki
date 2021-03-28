@@ -3,7 +3,7 @@
 The first step will be to ensure that the follow requirements are installed on your system :
 - gcc
 - cmake 3.10 +
-- qt 5
+- qt 5.15.0
 - conan
 
 The following requirements will be installed via Conan during the build process :
